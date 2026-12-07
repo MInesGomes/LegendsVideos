@@ -1,0 +1,6 @@
+{
+  "name": "Channel Video PWA",
+  "description": "Simple installable video player with custom subtitle controls for Off, English, Spanish, and Netherlands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
